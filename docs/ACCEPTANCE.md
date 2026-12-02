@@ -1,0 +1,67 @@
+# Acceptance — 64 mandatory named tests
+
+One actual unittest method per ID (e.g. test_a001_...). Subtests encouraged for variants; no skipped/expectedFailure tests, no tautological checks, no fixture edits. Additional discovered defects need tests. Test public APIs and CLI. Independent oracle tests must not call production entropy or ranking helpers to calculate expected values. Compare float math within 1e-10 internally or six-decimal strings within 1e-6; exact golden JSON and CSV checks still mandatory. Use fixed seeds, no time-based or network assertions.
+- A001: Load all three original models, preserve fields and defensive copy.
+- A002: Reject non-object top-level, missing/extra keys and wrong schema version including bool.
+- A003: Reject malformed JSON, invalid UTF-8, NaN/Infinity.
+- A004: Accept UTF-8 BOM and Chinese labels.
+- A005: Reject duplicate keys at root and nested answer maps.
+- A006: Reject invalid IDs, uppercase, empty, non-ASCII, overlength.
+- A007: Reject empty, whitespace-only, oversized, control/surrogate labels.
+- A008: Reject empty hypotheses, >64 hypotheses, duplicate hypothesis IDs.
+- A009: Reject weight 0, negative, >10000, bool, float, string and null.
+- A010: Accept exactly 64 hypotheses and 100 questions; reject 101 questions.
+- A011: Accept zero questions and constant questions.
+- A012: Reject duplicate question IDs and invalid cost including bool.
+- A013: Reject missing/extra question keys and incomplete/extra answer mapping.
+- A014: Reject invalid answer IDs and >16 distinct answers.
+- A015: Reject oversized files, directory and deep JSON cleanly.
+- A016: Entropy for 8 equal hypotheses exactly 3 bits at display precision.
+- A017: Entropy for singleton exactly zero; resolved status.
+- A018: Entropy for unequal weights 1 and 3 matches independent binary entropy.
+- A019: Equal-weight half split gain 1 and expected entropy 2.
+- A020: Singleton split gain 0.543564, score same at cost 1.
+- A021: Full identification gain 3, score 0.375000 at cost 8.
+- A022: Constant question zero gain, no-information, not eligible.
+- A023: Cost changes ranking: single before half despite lower raw gain.
+- A024: Outcome probabilities/weights and hypotheses lists correct; outcomes sorted by ID.
+- A025: Question ordering independent of input question order.
+- A026: Exact score tie broken by larger gain (construct equivalent score using 1-bit/cost1 and 2-bit/cost2).
+- A027: Identical gain and cost tie broken by ID.
+- A028: Weighted partitions use weights not counts.
+- A029: Compare original golden JSON as exact parsed data and exact key/list order.
+- A030: Compare original golden CSV as exact UTF-8 bytes.
+- A031: Answer single=yes yields h1 only, spent 1, entropy zero, resolved.
+- A032: Answer single=no leaves seven, each probability 0.142857, entropy 2.807355.
+- A033: Two sequential answers single=no,half=left leave h2,h3,h4; spent 3.
+- A034: Renormalize unequal weights after a valid answer.
+- A035: History answered questions are excluded and original order is preserved.
+- A036: Reject unknown question, unknown answer, repeated question, contradictory answer.
+- A037: Reject malformed history pairs and non-string fields.
+- A038: Allow manually answered constant question and charge it.
+- A039: Budget zero yields budget-exhausted if informative questions exist.
+- A040: Budget exactly equals cost makes question eligible.
+- A041: Over-budget question remains in report but cannot be recommended (construct higher-scoring expensive row).
+- A042: Reject spent > total budget and negative/bool/float/oversized budget.
+- A043: Unlimited budget uses null budget and balance; spent still tracked.
+- A044: All constant or no questions with multiple hypotheses: no-informative-question.
+- A045: Resolved takes precedence over exhausted budget; no recommendation.
+- A046: At least 150 seeded generated models: compare gains with independent outcome entropy formula.
+- A047: Generated cases: posterior and bucket weights conserve mass, nonnegative entropy and gain <= prior entropy.
+- A048: Generated cases: random history with a designated true model hypothesis never eliminates it.
+- A049: All three built-ins rank and condition without hard-coded result tables.
+- A050: Repeated calls and renderers deterministic, no model/history/report mutation.
+- A051: All formatted probability/entropy values have six places and canonical zero.
+- A052: CLI list sorted, works outside repository cwd with import path configured.
+- A053: CLI rank supports built-in ID and explicit model path, default text.
+- A054: CLI repeated --answer and --budget yield same report as API.
+- A055: CLI invalid options/format/missing model/invalid decimal budget exit 2, no stdout.
+- A056: CLI inconsistent answer and malformed model exit 2, no traceback.
+- A057: CLI help exits 0; valid non-ready results exit 0.
+- A058: JSON contains Unicode, correct schema and no machine-specific fields.
+- A059: CSV quotes commas/quotes and defuses formula-like prompt prefixes; JSON/text preserve original.
+- A060: CSV no remaining questions emits header only, no CRLF.
+- A061: Text includes all candidates, outcomes, status, recommendation and exact disclaimer.
+- A062: All renderers and CLI UTF-8 LF one terminal newline across OS.
+- A063: Untrusted strings treated as data; imports silent; no runtime writes/network/shell.
+- A064: Original normative docs and all original example files match embedded SHA-256 values.

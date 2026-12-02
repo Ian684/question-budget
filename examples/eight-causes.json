@@ -1,0 +1,109 @@
+{
+  "schema_version": 1,
+  "id": "eight-causes",
+  "title": "Eight equally likely causes",
+  "hypotheses": [
+    {
+      "id": "h1",
+      "label": "Cause 1",
+      "weight": 1
+    },
+    {
+      "id": "h2",
+      "label": "Cause 2",
+      "weight": 1
+    },
+    {
+      "id": "h3",
+      "label": "Cause 3",
+      "weight": 1
+    },
+    {
+      "id": "h4",
+      "label": "Cause 4",
+      "weight": 1
+    },
+    {
+      "id": "h5",
+      "label": "Cause 5",
+      "weight": 1
+    },
+    {
+      "id": "h6",
+      "label": "Cause 6",
+      "weight": 1
+    },
+    {
+      "id": "h7",
+      "label": "Cause 7",
+      "weight": 1
+    },
+    {
+      "id": "h8",
+      "label": "Cause 8",
+      "weight": 1
+    }
+  ],
+  "questions": [
+    {
+      "id": "half",
+      "prompt": "Is the cause in the left half?",
+      "cost": 2,
+      "answers": {
+        "h1": "left",
+        "h2": "left",
+        "h3": "left",
+        "h4": "left",
+        "h5": "right",
+        "h6": "right",
+        "h7": "right",
+        "h8": "right"
+      }
+    },
+    {
+      "id": "single",
+      "prompt": "Is cause 1 present?",
+      "cost": 1,
+      "answers": {
+        "h1": "yes",
+        "h2": "no",
+        "h3": "no",
+        "h4": "no",
+        "h5": "no",
+        "h6": "no",
+        "h7": "no",
+        "h8": "no"
+      }
+    },
+    {
+      "id": "identify",
+      "prompt": "Which exact cause?",
+      "cost": 8,
+      "answers": {
+        "h1": "h1",
+        "h2": "h2",
+        "h3": "h3",
+        "h4": "h4",
+        "h5": "h5",
+        "h6": "h6",
+        "h7": "h7",
+        "h8": "h8"
+      }
+    },
+    {
+      "id": "constant",
+      "prompt": "Does the system exist?",
+      "cost": 1,
+      "answers": {
+        "h1": "yes",
+        "h2": "yes",
+        "h3": "yes",
+        "h4": "yes",
+        "h5": "yes",
+        "h6": "yes",
+        "h7": "yes",
+        "h8": "yes"
+      }
+    }
+  ]
+}
