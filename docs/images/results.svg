@@ -1,0 +1,21 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='860' height='286' viewBox='0 0 860 286' role='img'>
+<rect width='860' height='286' rx='12' fill='#fcfcfb' stroke='#e6e5e1'/>
+<text x='24.0' y='36.0' font-family='Segoe UI, -apple-system, Helvetica, Arial, sans-serif' font-size='19' fill='#0b0b0b' text-anchor='start' font-weight='600'>Which question to ask next? (eight equally likely causes)</text>
+<text x='24.0' y='58.0' font-family='Segoe UI, -apple-system, Helvetica, Arial, sans-serif' font-size='13' fill='#52514e' text-anchor='start' font-weight='400'>Score = expected information gain per unit cost. The cheap yes/no question wins even though &#x27;identify&#x27; gains more bits.</text>
+<text x='24.0' y='270.0' font-family='Cascadia Mono, Consolas, monospace' font-size='11' fill='#8a8984' text-anchor='start' font-weight='400'>Source: python -m question_budget rank examples/eight-causes.json --format csv</text>
+<text x='304.0' y='101.0' font-family='Segoe UI, -apple-system, Helvetica, Arial, sans-serif' font-size='12.5' fill='#0b0b0b' text-anchor='end' font-weight='400'>single: Is cause 1 present?</text>
+<line x1='314' y1='86' x2='314' y2='112' stroke='#8a8984'/>
+<path d='M314,89 H630.0 Q634.0,89 634.0,93 V105 Q634.0,109 630.0,109 H314 Z' fill='#2a78d6'><title>single: Is cause 1 present?: 0.544</title></path>
+<text x='642.0' y='103.0' font-family='Segoe UI, -apple-system, Helvetica, Arial, sans-serif' font-size='12' fill='#52514e' text-anchor='start' font-weight='400'>0.544  = 0.54 bits ÷ cost 1</text>
+<text x='304.0' y='135.0' font-family='Segoe UI, -apple-system, Helvetica, Arial, sans-serif' font-size='12.5' fill='#0b0b0b' text-anchor='end' font-weight='400'>half: Is the cause in the left half?</text>
+<line x1='314' y1='120' x2='314' y2='146' stroke='#8a8984'/>
+<path d='M314,123 H604.3535627819356 Q608.3535627819356,123 608.3535627819356,127 V139 Q608.3535627819356,143 604.3535627819356,143 H314 Z' fill='#2a78d6'><title>half: Is the cause in the left half?: 0.500</title></path>
+<text x='616.4' y='137.0' font-family='Segoe UI, -apple-system, Helvetica, Arial, sans-serif' font-size='12' fill='#52514e' text-anchor='start' font-weight='400'>0.500  = 1.00 bits ÷ cost 2</text>
+<text x='304.0' y='169.0' font-family='Segoe UI, -apple-system, Helvetica, Arial, sans-serif' font-size='12.5' fill='#0b0b0b' text-anchor='end' font-weight='400'>identify: Which exact cause?</text>
+<line x1='314' y1='154' x2='314' y2='180' stroke='#8a8984'/>
+<path d='M314,157 H530.7651720864517 Q534.7651720864517,157 534.7651720864517,161 V173 Q534.7651720864517,177 530.7651720864517,177 H314 Z' fill='#2a78d6'><title>identify: Which exact cause?: 0.375</title></path>
+<text x='542.8' y='171.0' font-family='Segoe UI, -apple-system, Helvetica, Arial, sans-serif' font-size='12' fill='#52514e' text-anchor='start' font-weight='400'>0.375  = 3.00 bits ÷ cost 8</text>
+<text x='304.0' y='203.0' font-family='Segoe UI, -apple-system, Helvetica, Arial, sans-serif' font-size='12.5' fill='#0b0b0b' text-anchor='end' font-weight='400'>constant: Does the system exist?</text>
+<line x1='314' y1='188' x2='314' y2='214' stroke='#8a8984'/>
+<text x='322.0' y='205.0' font-family='Segoe UI, -apple-system, Helvetica, Arial, sans-serif' font-size='12' fill='#52514e' text-anchor='start' font-weight='400'>0.000  = 0.00 bits ÷ cost 1</text>
+</svg>

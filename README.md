@@ -1,3 +1,7 @@
+<!-- banner:start -->
+<p align="center"><img src="docs/images/banner.png" alt="question-budget" width="100%"></p>
+<!-- banner:end -->
+
 # Question Budget
 
 Question Budget is a small, offline Python tool for choosing the next question
@@ -5,6 +9,32 @@ by expected information gain per unit cost. It replays observed answers against
 a user-supplied table of mutually exclusive hypotheses and deterministic
 answers. It uses only the Python 3.10+ standard library; there is no
 installation step, network access, machine learning, or automatic diagnosis.
+
+<!-- glance:start -->
+## At a glance
+
+![question-budget terminal demo](docs/images/demo.gif)
+
+### Quick start
+
+```sh
+git clone https://github.com/Ian684/question-budget.git
+cd question-budget
+python -m question_budget rank examples/eight-causes.json
+python -m question_budget rank examples/eight-causes.json --budget 3 --answer single=no --answer half=left
+```
+
+### Architecture
+
+![question-budget architecture](docs/images/architecture.svg)
+
+### Example results
+
+![Ranking for `examples/eight-causes.json` before any answers.](docs/images/results.svg)
+
+*Ranking for `examples/eight-causes.json` before any answers. Generated from the tool's own output on the bundled examples.*
+
+<!-- glance:end -->
 
 ## Run it
 
