@@ -1,0 +1,248 @@
+{
+  "schema_version": 1,
+  "model": "eight-causes",
+  "title": "Eight equally likely causes",
+  "budget": null,
+  "spent": 0,
+  "remaining_budget": null,
+  "history": [],
+  "hypotheses": [
+    {
+      "id": "h1",
+      "label": "Cause 1",
+      "weight": 1,
+      "probability": "0.125000"
+    },
+    {
+      "id": "h2",
+      "label": "Cause 2",
+      "weight": 1,
+      "probability": "0.125000"
+    },
+    {
+      "id": "h3",
+      "label": "Cause 3",
+      "weight": 1,
+      "probability": "0.125000"
+    },
+    {
+      "id": "h4",
+      "label": "Cause 4",
+      "weight": 1,
+      "probability": "0.125000"
+    },
+    {
+      "id": "h5",
+      "label": "Cause 5",
+      "weight": 1,
+      "probability": "0.125000"
+    },
+    {
+      "id": "h6",
+      "label": "Cause 6",
+      "weight": 1,
+      "probability": "0.125000"
+    },
+    {
+      "id": "h7",
+      "label": "Cause 7",
+      "weight": 1,
+      "probability": "0.125000"
+    },
+    {
+      "id": "h8",
+      "label": "Cause 8",
+      "weight": 1,
+      "probability": "0.125000"
+    }
+  ],
+  "entropy": "3.000000",
+  "status": "ready",
+  "recommendation": "single",
+  "questions": [
+    {
+      "id": "single",
+      "prompt": "Is cause 1 present?",
+      "cost": 1,
+      "expected_entropy": "2.456436",
+      "gain": "0.543564",
+      "score": "0.543564",
+      "eligible": true,
+      "reason": "eligible",
+      "outcomes": [
+        {
+          "answer": "no",
+          "weight": 7,
+          "probability": "0.875000",
+          "entropy": "2.807355",
+          "hypotheses": [
+            "h2",
+            "h3",
+            "h4",
+            "h5",
+            "h6",
+            "h7",
+            "h8"
+          ]
+        },
+        {
+          "answer": "yes",
+          "weight": 1,
+          "probability": "0.125000",
+          "entropy": "0.000000",
+          "hypotheses": [
+            "h1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "half",
+      "prompt": "Is the cause in the left half?",
+      "cost": 2,
+      "expected_entropy": "2.000000",
+      "gain": "1.000000",
+      "score": "0.500000",
+      "eligible": true,
+      "reason": "eligible",
+      "outcomes": [
+        {
+          "answer": "left",
+          "weight": 4,
+          "probability": "0.500000",
+          "entropy": "2.000000",
+          "hypotheses": [
+            "h1",
+            "h2",
+            "h3",
+            "h4"
+          ]
+        },
+        {
+          "answer": "right",
+          "weight": 4,
+          "probability": "0.500000",
+          "entropy": "2.000000",
+          "hypotheses": [
+            "h5",
+            "h6",
+            "h7",
+            "h8"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "identify",
+      "prompt": "Which exact cause?",
+      "cost": 8,
+      "expected_entropy": "0.000000",
+      "gain": "3.000000",
+      "score": "0.375000",
+      "eligible": true,
+      "reason": "eligible",
+      "outcomes": [
+        {
+          "answer": "h1",
+          "weight": 1,
+          "probability": "0.125000",
+          "entropy": "0.000000",
+          "hypotheses": [
+            "h1"
+          ]
+        },
+        {
+          "answer": "h2",
+          "weight": 1,
+          "probability": "0.125000",
+          "entropy": "0.000000",
+          "hypotheses": [
+            "h2"
+          ]
+        },
+        {
+          "answer": "h3",
+          "weight": 1,
+          "probability": "0.125000",
+          "entropy": "0.000000",
+          "hypotheses": [
+            "h3"
+          ]
+        },
+        {
+          "answer": "h4",
+          "weight": 1,
+          "probability": "0.125000",
+          "entropy": "0.000000",
+          "hypotheses": [
+            "h4"
+          ]
+        },
+        {
+          "answer": "h5",
+          "weight": 1,
+          "probability": "0.125000",
+          "entropy": "0.000000",
+          "hypotheses": [
+            "h5"
+          ]
+        },
+        {
+          "answer": "h6",
+          "weight": 1,
+          "probability": "0.125000",
+          "entropy": "0.000000",
+          "hypotheses": [
+            "h6"
+          ]
+        },
+        {
+          "answer": "h7",
+          "weight": 1,
+          "probability": "0.125000",
+          "entropy": "0.000000",
+          "hypotheses": [
+            "h7"
+          ]
+        },
+        {
+          "answer": "h8",
+          "weight": 1,
+          "probability": "0.125000",
+          "entropy": "0.000000",
+          "hypotheses": [
+            "h8"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "constant",
+      "prompt": "Does the system exist?",
+      "cost": 1,
+      "expected_entropy": "3.000000",
+      "gain": "0.000000",
+      "score": "0.000000",
+      "eligible": false,
+      "reason": "no-information",
+      "outcomes": [
+        {
+          "answer": "yes",
+          "weight": 8,
+          "probability": "1.000000",
+          "entropy": "3.000000",
+          "hypotheses": [
+            "h1",
+            "h2",
+            "h3",
+            "h4",
+            "h5",
+            "h6",
+            "h7",
+            "h8"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "schema_version": 1,
+  "id": "requirements",
+  "title": "Fictional requirements interview",
+  "hypotheses": [
+    {
+      "id": "speed",
+      "label": "Fast response",
+      "weight": 3
+    },
+    {
+      "id": "privacy",
+      "label": "Local-only data",
+      "weight": 3
+    },
+    {
+      "id": "price",
+      "label": "Low operating cost",
+      "weight": 2
+    },
+    {
+      "id": "access",
+      "label": "Accessible interface",
+      "weight": 2
+    }
+  ],
+  "questions": [
+    {
+      "id": "offline",
+      "prompt": "Is local-only operation essential?",
+      "cost": 1,
+      "answers": {
+        "speed": "no",
+        "privacy": "yes",
+        "price": "no",
+        "access": "no"
+      }
+    },
+    {
+      "id": "priority",
+      "prompt": "Which broad area matters most?",
+      "cost": 2,
+      "answers": {
+        "speed": "performance",
+        "privacy": "constraints",
+        "price": "constraints",
+        "access": "experience"
+      }
+    },
+    {
+      "id": "cost",
+      "prompt": "Is low operating cost the primary goal?",
+      "cost": 1,
+      "answers": {
+        "speed": "no",
+        "privacy": "no",
+        "price": "yes",
+        "access": "no"
+      }
+    },
+    {
+      "id": "direct",
+      "prompt": "Which single priority wins?",
+      "cost": 4,
+      "answers": {
+        "speed": "speed",
+        "privacy": "privacy",
+        "price": "price",
+        "access": "access"
+      }
+    }
+  ]
+}

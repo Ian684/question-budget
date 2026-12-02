@@ -1,0 +1,73 @@
+{
+  "schema_version": 1,
+  "id": "network",
+  "title": "Fictional network troubleshooting",
+  "hypotheses": [
+    {
+      "id": "dns",
+      "label": "DNS configuration",
+      "weight": 4
+    },
+    {
+      "id": "link",
+      "label": "Disconnected link",
+      "weight": 3
+    },
+    {
+      "id": "route",
+      "label": "Routing configuration",
+      "weight": 2
+    },
+    {
+      "id": "service",
+      "label": "Service unavailable",
+      "weight": 1
+    }
+  ],
+  "questions": [
+    {
+      "id": "link-test",
+      "prompt": "Does the local link appear up?",
+      "cost": 1,
+      "answers": {
+        "dns": "yes",
+        "link": "no",
+        "route": "yes",
+        "service": "yes"
+      }
+    },
+    {
+      "id": "name-test",
+      "prompt": "Does name resolution succeed?",
+      "cost": 1,
+      "answers": {
+        "dns": "no",
+        "link": "no",
+        "route": "yes",
+        "service": "yes"
+      }
+    },
+    {
+      "id": "route-test",
+      "prompt": "Does the route test succeed?",
+      "cost": 2,
+      "answers": {
+        "dns": "yes",
+        "link": "no",
+        "route": "no",
+        "service": "yes"
+      }
+    },
+    {
+      "id": "full-check",
+      "prompt": "Which cause does the full synthetic check identify?",
+      "cost": 6,
+      "answers": {
+        "dns": "dns",
+        "link": "link",
+        "route": "route",
+        "service": "service"
+      }
+    }
+  ]
+}

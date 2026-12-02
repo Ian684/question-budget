@@ -1,0 +1,5 @@
+id,prompt,cost,expected_entropy,gain,score,eligible,reason
+single,Is cause 1 present?,1,2.456436,0.543564,0.543564,true,eligible
+half,Is the cause in the left half?,2,2.000000,1.000000,0.500000,true,eligible
+identify,Which exact cause?,8,0.000000,3.000000,0.375000,true,eligible
+constant,Does the system exist?,1,3.000000,0.000000,0.000000,false,no-information
