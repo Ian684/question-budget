@@ -118,8 +118,22 @@ Observed on the implementation branch:
 Windows, and macOS with Python 3.10 and 3.13 (six matrix jobs total). The
 workflow runs on pushes and pull requests with read-only `contents` permission.
 
-CI run IDs, job results, and links will be recorded here after the first
-observable run. Local results are not a substitute for those platform runs.
+Actions run [46882072068](https://github.com/Ian684/question-budget/actions/runs/46882072068)
+completed successfully on implementation commit
+`f1817179803a0de655607caa0c5c3a9501d3ae0c`. All six jobs passed:
+
+| Environment | Result |
+| --- | --- |
+| Ubuntu / Python 3.10 | [Pass](https://github.com/Ian684/question-budget/actions/runs/46882072068/job/143463461195) |
+| Ubuntu / Python 3.13 | [Pass](https://github.com/Ian684/question-budget/actions/runs/46882072068/job/143463461324) |
+| Windows / Python 3.10 | [Pass](https://github.com/Ian684/question-budget/actions/runs/46882072068/job/143463461311) |
+| Windows / Python 3.13 | [Pass](https://github.com/Ian684/question-budget/actions/runs/46882072068/job/143463460882) |
+| macOS / Python 3.10 | [Pass](https://github.com/Ian684/question-budget/actions/runs/46882072068/job/143463461193) |
+| macOS / Python 3.13 | [Pass](https://github.com/Ian684/question-budget/actions/runs/46882072068/job/143463461267) |
+
+Local results and these CI results are separate observations. A follow-up
+report-only commit is also checked by the same PR workflow; its current status
+is available in the [PR checks](https://github.com/Ian684/question-budget/pull/1/checks).
 
 ## Repository settings and limits
 
